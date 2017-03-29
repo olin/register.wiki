@@ -26,8 +26,8 @@ setTimeout(function() {
 }, 1000);
 ```
 
-## Importing/Exporting
-Use the `import` syntax instead of `require`, and `export default` instead of `module.exports`.
+##  Frontend Only: Importing/Exporting
+In any frontend code, use the `import` syntax instead of `require`, and `export default` instead of `module.exports`.  For backend code such as models, continue using the es5 syntax here because this isn't supported in Node.
 ```javascript
 //es6
 import mongoose from 'mongoose';
